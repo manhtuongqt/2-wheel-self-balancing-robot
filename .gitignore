@@ -1,0 +1,23 @@
+# Arduino-specific
+.temp/
+*.elf
+*.bin
+*.hex
+*.lst
+*.map
+*.o
+*.a
+*.sym
+*.log
+
+# IDE-specific
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+.DS_Store
